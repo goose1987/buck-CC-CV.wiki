@@ -1,3 +1,5 @@
+**Constant current battery charger with MPPT**
+
 ![block_diagram](https://github.com/goose1987/buck-CC-CV/blob/master/block_diagram.PNG)
 
 ## Functional Requirements
