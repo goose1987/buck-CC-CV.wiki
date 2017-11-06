@@ -2,7 +2,7 @@
 
 iterate over discrete core geometry and material to optimize loss based on desired max output current. Increase winding results in lower flux swings but higher DC loss. AC winding losses are dependent on geometry and are accounted for later in finite element modeling.
 
-Automated using matlab scripts : https://github.com/goose1987/buck-CC-CV/tree/master/magnetics
+matlab scripts : https://github.com/goose1987/buck-CC-CV/tree/master/magnetics
 
 EPCOS/TDK cores
 
