@@ -25,7 +25,7 @@ GaN have very small surface area to dissipate heat. In addition, for high voltag
 
 Comparing 3 200V eGaN devices shows EPC2010C as the best candidate for the application
 
-Fsw max ~= 475 kHz
+Fsw ~= 425 kHz to allow for syncing higher to a max of 500kHz
 
 ## max power point tracking
 Solar array voltages, and the corresponding max power point voltage, are strong function of temperature. Use a small PTC to sense array voltage and add feedforward to the control loop. Converter will regulate input voltage and track power point based on array voltage. This assumes good knowledge of array temperature and pre-characterization of array voltage as a function of temperature. Pretty coarse but simpler than more advanced control like perturb and observe or incremental conductance
