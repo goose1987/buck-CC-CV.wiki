@@ -4,7 +4,6 @@ iterate over discrete core geometry and material to optimize loss based on desir
 
 Automated using matlab scripts : https://github.com/goose1987/buck-CC-CV/tree/master/magnetics
 
-Only a subset is shown, similar analysis can be extended to a wide range of core types and materials. Core size and winding configuration are discrete and computational time are relative cheap. 
 EPCOS/TDK cores
 
 ![N87](https://github.com/goose1987/buck-CC-CV/blob/master/magnetics/lossVturn_N87.png)
