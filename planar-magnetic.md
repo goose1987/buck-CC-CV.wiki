@@ -1,11 +1,10 @@
-## Optimize for DC resistive loss + approximate core loss
+## Optimization through iteration
 
-iterate over discrete core geometry and material to optimize loss based on desired max output current. Increase winding results in lower flux but higher DC loss. AC winding losses are dependent on geometry and are accounted for later in finite element modeling.
+iterate over discrete core geometry and material to optimize loss based on desired max output current. Increase winding results in lower flux swings but higher DC loss. AC winding losses are dependent on geometry and are accounted for later in finite element modeling.
 
 Automated using matlab scripts : https://github.com/goose1987/buck-CC-CV/tree/master/magnetics
 
-Only a subset is shown, similar analysis can be extended to wide range of core types and materials
-
+Only a subset is shown, similar analysis can be extended to a wide range of core types and materials. Core size and winding configuration are discrete and computational time are relative cheap. 
 EPCOS/TDK cores
 
 ![N87](https://github.com/goose1987/buck-CC-CV/blob/master/magnetics/lossVturn_N87.png)
