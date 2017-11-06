@@ -11,6 +11,8 @@ calculations : https://github.com/goose1987/buck-CC-CV/blob/master/stability/inp
 
 **filter impedance and converter input impedance @ different output loading**
 
+keep filter impedance lower than converter input impedance over operation range
+
 ![](https://github.com/goose1987/buck-CC-CV/blob/master/stability/ZfilterVinputZ.png)
 
 **current attenuation through filter**
