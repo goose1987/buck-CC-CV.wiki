@@ -9,11 +9,11 @@ Since high voltage(100V+) ceramics are difficult to procure, use an parallel R+L
 
 calculations : https://github.com/goose1987/buck-CC-CV/blob/master/stability/input_filter.m
 
-plot of filter impedance and converter input impedance at different output loading
+**filter impedance and converter input impedance @ different output loading**
 
 ![](https://github.com/goose1987/buck-CC-CV/blob/master/stability/ZfilterVinputZ.png)
 
-current attenuation through filter
+**current attenuation through filter**
 
 ![](https://github.com/goose1987/buck-CC-CV/blob/master/stability/attenuation.png)
 
