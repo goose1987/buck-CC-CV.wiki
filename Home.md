@@ -12,8 +12,6 @@
 * Output current regulation = +/- 10%
 * Power point tracking efficiency = 80%
 
-Design currently does not have an input filter
-
 Schematic : https://github.com/goose1987/buck-CC-CV/blob/master/board/buck_160_28_300_sch.pdf
 
 # Key Design Areas
